@@ -1,4 +1,4 @@
-# standard-vector-web
+# Standard Vector Web
 
 Web client for **Standard Vector** — a corporate AI Governance & FinOps
 platform. Ships the **Dynamic Momentum design system** (living documentation
